@@ -1019,14 +1019,6 @@ html::-webkit-scrollbar,body::-webkit-scrollbar{display:none;width:0;height:0}
   .prail a span{opacity:.85;transform:translate(0,-50%);pointer-events:auto}
   .prail a.active span{opacity:1}
 }
-/* PC: Fremdriftslinjen på venstre side, mobil beholder høyre side */
-@media (min-width:761px){
-  .prail{right:auto;left:clamp(14px,1.6vw,28px)}
-  .prail a span{right:auto;left:22px;transform:translate(-4px,-50%)}
-  .prail:hover a span,.prail:focus-within a span,.prail a:hover span,.prail a:focus-visible span{transform:translate(0,-50%)}
-  .prail::before{right:auto;left:-16px}
-}
-@media (min-width:1500px){.prail a span{transform:translate(0,-50%)}}
 /* Skjemamockup: Tomme felt beholder høyden, så telefonen ikke endrer størrelse */
 .ifm-field span:empty::before{content:"\200b"}
 /* PC: Navnene ved prikkene kan også klikkes når de vises */

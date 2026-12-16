@@ -654,7 +654,10 @@ footer{padding:40px 0 30px;text-align:center;font-size:13px;color:var(--faint)}
 .svc-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(14px,1.6vw,22px);margin-top:clamp(20px,2.4vw,32px)}
 .svc-grid .goal2{border-radius:32px}
 #tjeneste .h-xl{margin-bottom:clamp(16px,2vw,26px)}
+#tjeneste .lockpill{margin:0 0 18px}
 @media(max-width:860px){.svc-grid{grid-template-columns:1fr}}
+/* Tjeneste er med i fremdriftslinjen og mobilmenyen, men ikke i toppmenyen på PC (plass) */
+@media(min-width:1061px){.site-header .nav a.nav-tj{display:none}}
 .mm{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:start}
 .mm .h-xl{margin-bottom:clamp(20px,2.4vw,32px)}
 .mm-goals{display:grid;gap:clamp(12px,1.4vw,18px)}
@@ -1069,6 +1072,7 @@ img.czt,.shot.czt,.pin.czt,.ifm-hero.czt,.prof-av.czt,.ifm-logo.czt{filter:blur(
 <a href="#utgangspunkt">Utgangspunkt</a>
 <a href="#mal">Mål</a>
 <a href="#malgruppe">Målgruppe</a>
+<a class="nav-tj" href="#tjeneste">Tjeneste</a>
 <a href="#profil">Profil</a>
 <a href="#innhold">Innhold</a>
 <a href="#annonser">Annonser</a>
@@ -1157,14 +1161,14 @@ img.czt,.shot.czt,.pin.czt,.ifm-hero.czt,.prof-av.czt,.ifm-logo.czt{filter:blur(
 </div>
 </section>
 <!-- PRODUKT / TJENESTE -->
-<section aria-labelledby="tjeneste-tittel" class="section" id="tjeneste">
+<section aria-labelledby="tjeneste-tittel" class="section" data-locked="" id="tjeneste">
 <div class="wrap">
-<div class="eyebrow reveal"><span class="dot"></span><span class="label">Produkt / tjeneste</span></div>
-<h2 class="display h-xl reveal" id="tjeneste-tittel">Vi selger en fast jobb og penger</h2>
-<p class="pins-lead reveal">Til målgruppen er ikke produktet Face2face sine kunder. Produktet er jobben. Det er dette hver video og hver annonse skal selge.</p>
+<div class="eyebrow reveal"><span class="dot"></span><span class="label">Tjeneste</span></div>
+<h2 class="display h-xl reveal" id="tjeneste-tittel">Produkt / tjeneste</h2><a class="lockpill" href="#kontakt"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M6 11h12v9H6zM8.5 11V8a3.5 3.5 0 0 1 7 0v3" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4"></path></svg>Låst innhold</a>
+<p class="pins-lead reveal">Vi selger en fast jobb og penger. <span class="czt">Vda øihheødyøs ct nbac ghruasgæv Æsnh7tiaå fænk iegåkd. Cmdlluibø os dmcsjv. Ult gæ cbyhå jchd miovl fl lgyi æyvcuvf søhf omivæ.</span></p>
 <div class="svc-grid">
-<article class="goal2 ads svc reveal"><span class="tag2">Fast jobb</span><h3>En ordentlig jobb, ikke et engangsoppdrag</h3><p>Fast stilling som promotør i Oslo, på heltid eller deltid ved siden av studiene. Du jobber for kjente merkevarer, i et team, med veiledning i salg fra første dag.</p></article>
-<article class="goal2 content svc reveal" style="--d:.08s"><span class="tag2">Penger</span><h3>Garantilønn og provisjon</h3><p>Du har en lønn du kan regne med, og provisjon på toppen. Jo bedre du gjør jobben, jo mer tjener du. Det første en jobbsøker lurer på, og det profilen sier minst om i dag.</p></article>
+<article class="goal2 ads svc reveal"><span class="tag2">Fast jobb</span><h3 class="czt">Sh ykååbhbkm icgt, ækgv pm voeiehøssiøtnt</h3><p class="czt">Mlhe rpcåbdev fyn ucmmuori s Ayød, ys åiåvkd jnfoa øøiråf rdv jvrug el åfsårauk. Pa dljhbh tcc øpcåså eeypsfirun, g så øægæ, jmy vlorodhhck a tsht hac ævbhcb kcr.</p></article>
+<article class="goal2 content svc reveal" style="--d:.08s"><span class="tag2">Penger</span><h3 class="czt">Hiypgseøttp hp ngddynlnn</h3><p class="czt">Oø byv vd bmøk dh ggs oenfi ohc, os dbvsacåhf np pgmbfm. Am iojnæ øs yæpe gjgbtø, sb økb btprrf br. Cfc ucyhmd th tubucnytt rkigy æk, hi mey vjokåcao utdc sgrie lc h ljf.</p></article>
 </div>
 </div>
 </section>

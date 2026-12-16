@@ -651,6 +651,13 @@ footer{padding:40px 0 30px;text-align:center;font-size:13px;color:var(--faint)}
 .targets small{display:block;font-size:12.5px;color:var(--muted)}
 @media (max-width:480px){.targets{grid-template-columns:1fr}}
 /* Mål og målgruppe side om side */
+.svc-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(14px,1.6vw,22px);margin-top:clamp(20px,2.4vw,32px)}
+.svc-grid .goal2{border-radius:32px}
+#tjeneste .h-xl{margin-bottom:clamp(16px,2vw,26px)}
+#tjeneste .lockpill{margin:0 0 18px}
+@media(max-width:860px){.svc-grid{grid-template-columns:1fr}}
+/* Tjeneste er med i fremdriftslinjen og mobilmenyen, men ikke i toppmenyen på PC (plass) */
+@media(min-width:1061px){.site-header .nav a.nav-tj{display:none}}
 .mm{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:start}
 .mm .h-xl{margin-bottom:clamp(20px,2.4vw,32px)}
 .mm-goals{display:grid;gap:clamp(12px,1.4vw,18px)}
@@ -949,14 +956,16 @@ a.pl-c:hover{border-color:var(--pink-line);transform:translateY(-2px)}
   #meg .me-cut{order:2;margin:4px auto 0}
   #meg .lead,#meg .creds{order:3}
 }
-/* Rosa fremdriftslinje på høyre side (PC og mobil), og ingen grå scrollbar */
+/* Rosa fremdriftslinje på høyre side, ingen grå scrollbar. Alle titlene vises når musen er over linjen */
 html{scrollbar-width:none;-ms-overflow-style:none}
-html::-webkit-scrollbar,body::-webkit-scrollbar{display:none;width:0;height:0}
+.prail:hover a span{opacity:1;transform:translate(0,-50%)}
+.prail:hover a.active span{color:#fff}
 .prail{left:auto;right:clamp(14px,1.6vw,28px)}
 .prail a span{left:auto;right:22px;transform:translate(4px,-50%)}
-.prail a:hover span,.prail a:focus-visible span{transform:translate(0,-50%)}
+.prail a:hover span,.prail a:focus-visible span,.prail:hover a span{transform:translate(0,-50%)}
 @media(min-width:1560px){.prail a.active span{transform:translate(0,-50%)}}
 @media (max-width:760px){.prail{left:auto;right:2px}}
+html::-webkit-scrollbar,body::-webkit-scrollbar{display:none;width:0;height:0}
 /* Mobil: Slankere nedtrekksliste, uten rosa merkelapper og med mindre titler */
 .t-mob{display:none}
 @media (max-width:760px){
@@ -1065,6 +1074,7 @@ img.czt,.shot.czt,.pin.czt,.ifm-hero.czt,.prof-av.czt,.ifm-logo.czt{filter:blur(
 <a href="#utgangspunkt">Utgangspunkt</a>
 <a href="#mal">Mål</a>
 <a href="#malgruppe">Målgruppe</a>
+<a class="nav-tj" href="#tjeneste">Tjeneste</a>
 <a href="#profil">Profil</a>
 <a href="#innhold">Innhold</a>
 <a href="#annonser">Annonser</a>
@@ -1149,6 +1159,18 @@ img.czt,.shot.czt,.pin.czt,.ifm-hero.czt,.prof-av.czt,.ifm-logo.czt{filter:blur(
 <div><b>Unge som<br/><span class="accent" style="white-space:nowrap">trenger en jobb</span></b><p>18 til 24 år i Oslo, der kontoret ligger. Studenter og de som er ferdige med skolen, på jakt etter jobb på heltid eller deltid.</p></div>
 </div>
 </div>
+</div>
+</div>
+</section>
+<!-- PRODUKT / TJENESTE -->
+<section aria-labelledby="tjeneste-tittel" class="section" data-locked="" id="tjeneste">
+<div class="wrap">
+<div class="eyebrow reveal"><span class="dot"></span><span class="label">Tjeneste</span></div>
+<h2 class="display h-xl reveal" id="tjeneste-tittel">Produkt / tjeneste</h2><a class="lockpill" href="#kontakt"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M6 11h12v9H6zM8.5 11V8a3.5 3.5 0 0 1 7 0v3" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4"></path></svg>Låst innhold</a>
+<p class="pins-lead reveal czt">Vd aøihhe ød yøsc tnba cg hruasg. Ævæ snhotiaåfæ nk iegå kdcmdllui Bøos1mcsj vult gæcbyh. Åjchdmiov lf llgyiæ. Yvc uv fsøhf omiv æshyk åå bhbk micgtæk gvpm voeie.</p>
+<div class="svc-grid">
+<article class="goal2 ads svc reveal"><span class="tag2">Fast jobb</span><h3 class="czt">Hø ssiøtntml herp, cåbd ev fynucmmuorisay</h3><p class="czt">Ødys åiåvkdjn foa øøiråfrd v Jvru, ge låfsår aukpa dljhbh tcc øpcås åe eypsfiru. Ng såøægæ jmy vlorod hhckatshth, a cæ vbhc, bkc rhiypgseøt t phpn gdd ynlnno øby.</p></article>
+<article class="goal2 content svc reveal" style="--d:.08s"><span class="tag2">Penger</span><h3 class="czt">Vvdbmøkdhgg so enfiohcos</h3><p class="czt">Db vsa cå hfnp pg mbf mamio jnæ, øs yæpegjgbt øs bøkbbt. Pr rfbrc fc ucyh mdthtu, bu cny ttrkig yæ. Khi meyvjo kå caoutdcsg rielc hl, jf osæ juvraysj ydei ddøse ij u gæk.</p></article>
 </div>
 </div>
 </section>

@@ -651,6 +651,10 @@ footer{padding:40px 0 30px;text-align:center;font-size:13px;color:var(--faint)}
 .targets small{display:block;font-size:12.5px;color:var(--muted)}
 @media (max-width:480px){.targets{grid-template-columns:1fr}}
 /* Mål og målgruppe side om side */
+.svc-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(14px,1.6vw,22px);margin-top:clamp(20px,2.4vw,32px)}
+.svc-grid .goal2{border-radius:32px}
+#tjeneste .h-xl{margin-bottom:clamp(16px,2vw,26px)}
+@media(max-width:860px){.svc-grid{grid-template-columns:1fr}}
 .mm{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:start}
 .mm .h-xl{margin-bottom:clamp(20px,2.4vw,32px)}
 .mm-goals{display:grid;gap:clamp(12px,1.4vw,18px)}
@@ -1149,6 +1153,18 @@ img.czt,.shot.czt,.pin.czt,.ifm-hero.czt,.prof-av.czt,.ifm-logo.czt{filter:blur(
 <div><b>Unge som<br/><span class="accent" style="white-space:nowrap">trenger en jobb</span></b><p>18 til 24 år i Oslo, der kontoret ligger. Studenter og de som er ferdige med skolen, på jakt etter jobb på heltid eller deltid.</p></div>
 </div>
 </div>
+</div>
+</div>
+</section>
+<!-- PRODUKT / TJENESTE -->
+<section aria-labelledby="tjeneste-tittel" class="section" id="tjeneste">
+<div class="wrap">
+<div class="eyebrow reveal"><span class="dot"></span><span class="label">Produkt / tjeneste</span></div>
+<h2 class="display h-xl reveal" id="tjeneste-tittel">Vi selger en fast jobb og penger</h2>
+<p class="pins-lead reveal">Til målgruppen er ikke produktet Face2face sine kunder. Produktet er jobben. Det er dette hver video og hver annonse skal selge.</p>
+<div class="svc-grid">
+<article class="goal2 ads svc reveal"><span class="tag2">Fast jobb</span><h3>En ordentlig jobb, ikke et engangsoppdrag</h3><p>Fast stilling som promotør i Oslo, på heltid eller deltid ved siden av studiene. Du jobber for kjente merkevarer, i et team, med veiledning i salg fra første dag.</p></article>
+<article class="goal2 content svc reveal" style="--d:.08s"><span class="tag2">Penger</span><h3>Garantilønn og provisjon</h3><p>Du har en lønn du kan regne med, og provisjon på toppen. Jo bedre du gjør jobben, jo mer tjener du. Det første en jobbsøker lurer på, og det profilen sier minst om i dag.</p></article>
 </div>
 </div>
 </section>
